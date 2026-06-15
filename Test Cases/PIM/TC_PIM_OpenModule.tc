@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PIM_OpenModule</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>45954a02-fa6b-4bce-8f43-61c2e24dbbdd</testCaseGuid>
+</TestCaseEntity>

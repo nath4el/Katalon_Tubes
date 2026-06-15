@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Dashboard_MenuVisible</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>2ccd8a18-aec8-4a38-ab44-1b6d3bb52dff</testCaseGuid>
+</TestCaseEntity>

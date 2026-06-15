@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_MyInfo_PersonalDetailsVisible</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>84268b25-5c80-4c86-8105-aed0f3e9e0f0</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Admin_AddUser_EmptyField</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>bb63d4eb-0af6-4c4a-8694-7b7bd34b3c05</testCaseGuid>
+</TestCaseEntity>

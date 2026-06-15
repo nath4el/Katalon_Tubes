@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PIM_AddEmployee_Open</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>cfe5e4d6-c1f1-4214-aca9-4f4b89da1453</testCaseGuid>
+</TestCaseEntity>

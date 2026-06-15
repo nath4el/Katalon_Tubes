@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_Dashboard_QuickLaunch</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>1bb78e77-d27c-4e6b-a7f2-0abf2efdbb17</testCaseGuid>
+</TestCaseEntity>

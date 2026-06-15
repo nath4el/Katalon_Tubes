@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC_PIM_AddEmployee_EmptyFirstName</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>65232a7e-3172-41f5-a6c6-e18204e0df6b</testCaseGuid>
+</TestCaseEntity>
